@@ -1,7 +1,7 @@
 **Alpha-Version 0.2: Einbauen von EF Core, DI und dem MVVM Designpatter**
 
 Der Code wurde auf das MVVM-Designpattern umgestellt, mit Dependency Injection und EF Core (SqlServer) erweitert, sowie die Logik entsprechend angepasst und optimiert.
-Weitere Infos folgen in den nächsten Tagen...
+Weitere Infos folgen...
 
 
 
